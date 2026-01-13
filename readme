@@ -1,0 +1,3 @@
+Kernel Patch Module for r/w phy memory only support arm64
+
+最初版代码，非无脑成品，仅开源读写代码
